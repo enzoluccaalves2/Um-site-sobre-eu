@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 75px;
+}
+
+strong{
+    color: #22D4FD;
+}
+
+.cabecalho{
+    padding: 2% 0% 0% 0%;
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+}
+
+.cabecalho__menu{
+font-family: 'Montserrat' ,sans-serif;
+font-size: 24px;
+font-weight: 600;
+color: #22D4FD;
+text-decoration: none;
+padding: 15px;
+}
+
+.imagi{
+    height: 500px;
+    width: 500px;
+}
+
+.rodape{
+padding: 24px;
+color: black;
+background-color: #22D4FD;
+text-align: center;
+margin-top: 50px;
+font-family: 'Montserrat' , sans-serif;
+}   
+
+@media (max-width:630px){
+
+    .cabecalho{
+        flex-direction: column-reverse;
+    }
+
+    body{
+        margin: 10px;
+        border: 10px;
+    }
+
+    .imagi{
+        height: 285px;
+        width: 285px;
+    }
+
+    .cabecalho{
+        padding: 5px;
+    }
+
+}                       
